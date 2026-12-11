@@ -5,9 +5,6 @@ import path from 'path';
 import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
-  base: '/chatbot/', // 1번에서 바꾼 영문 저장소 이름과 똑같이 입력
-  plugins: [react()],
-})
   return {
     base: "/chatbot/",
     plugins: [
