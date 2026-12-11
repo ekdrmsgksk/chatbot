@@ -1,0 +1,6 @@
+{
+  "name": "인문대학 학사 안내 데스크",
+  "description": "인문대 학생들을 위한 전공·졸업요건·복수전공·수강신청 학사 안내 챗봇 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
